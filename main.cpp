@@ -5,6 +5,7 @@
 #include <memory>
 #include <array>
 #include <limits>
+#include "Numerical_Game.h"
 
 
 void memory()
@@ -34,8 +35,8 @@ int main() {
         std::cout << "\n==============================\n"
             << "   FCAI Board Games Menu\n"
             << "==============================\n"
-            << "1. Classic X-O (3x3)\n"
-            << "2. Memory X-O (3x3)\n"
+            << "1. Memory X-O (3x3)\n"
+            << "2. Numerical X-O (3x3)\n"
             << "0. Exit\n"
             << "Choose a game: ";
 
