@@ -7,15 +7,6 @@
 #include <limits>
 
 
-void play_xo() {
-    auto ui = std::make_shared<XOConsoleUI>();
-    auto board = std::make_shared<XOBoard>();
-    auto players = ui->setup_players();
-
-    bgf::GameEngine<char> game(board, players, ui);
-    game.run();
-}
-
 void memory()
 {
     auto ui = std::make_shared<XOConsoleUI>();
@@ -27,6 +18,16 @@ void memory()
     game.run();
 }
 
+void play_numerical()
+{
+    auto ui = std::make_shared<NumericalConsoleUI>();
+    auto board = std::make_shared<numerical_Board>();
+
+    auto players = ui->setup_players();
+
+    bgf::GameEngine<int> game(board, players, ui);
+    game.run();
+}
 
 int main() {
     while (true) {
@@ -49,10 +50,10 @@ int main() {
 
         switch (choice) {
         case 1:
-            play_xo();
+            memory();
             break;
         case 2:
-            memory();
+            play_numerical();
             break;
         default:
             std::cout << "Invalid choice. Try again.\n";
