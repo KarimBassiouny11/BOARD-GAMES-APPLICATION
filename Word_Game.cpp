@@ -327,7 +327,7 @@ WordConsoleUI::get_human_move(const bgf::Player<char>& player)
     if (!(cin >> row >> column >> letter))
     {
         cin.clear();
-        cin.ignore(numeric_limits<streamsize>::max(), '\\n');
+        cin.ignore(numeric_limits<streamsize>::max(), '\n');
         return nullopt;
     }
 
