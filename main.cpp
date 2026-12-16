@@ -58,6 +58,8 @@ int main() {
             << "==============================\n"
             << "1. Memory X-O (3x3)\n"
             << "2. Numerical X-O (3x3)\n"
+            << "3. SUS (3x3)\n"
+            << "4. Four in a Row (6x7)\n"            
             << "0. Exit\n"
             << "Choose a game: ";
 
