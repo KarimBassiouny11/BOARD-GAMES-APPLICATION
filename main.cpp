@@ -17,7 +17,6 @@
 #include <limits>
 #include <memory>
 
-
 void play_memory()
 {
     auto ui = std::make_shared<XOConsoleUI>();
